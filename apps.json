@@ -24,15 +24,17 @@
   },
   {
     "cat" : "Ứng dụng",
-    "desc" : "",
-    "descEn" : "",
+    "desc" : "What it does\nA phone camera simulator that plays your own videos where the live view would be\nCustomization\nBack camera footage, front camera footage, loop, restart on open, video zoom, gallery photo. Hold the top to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recording videos, skits, live demos\n",
+    "descEn" : "What it does\nA phone camera simulator that plays your own videos where the live view would be\nCustomization\nBack camera footage, front camera footage, loop, restart on open, video zoom, gallery photo. Hold the top to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recording videos, skits, live demos\n",
     "icon" : "images/f707687e-icon.png?v=1797782071",
     "id" : "f707687e",
     "ipa" : "",
     "name" : "Camera",
     "price" : 24.69,
     "shots" : [
-
+      "images/f707687e-1797783829-0.jpg?v=1797783831",
+      "images/f707687e-1797783831-1.jpg?v=1797783833",
+      "images/f707687e-1797783833-2.jpg?v=1797783835"
     ],
     "sub" : "Camera Fake",
     "subEn" : "",
@@ -46,7 +48,7 @@
     "id" : "12465709",
     "ipa" : "",
     "name" : "Binance",
-    "price" : 0,
+    "price" : 57.59,
     "shots" : [
 
     ],
