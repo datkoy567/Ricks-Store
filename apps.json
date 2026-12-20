@@ -164,7 +164,7 @@
     "cat" : "Ứng dụng",
     "desc" : "What it does\nSimulates a mobile crypto wallet: live prices, charts, send, receive, swap, Markets and Perps, in play coins\nCustomization\nWallet name, coin balances, currency, light or dark theme. Hold the top of the screen to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, screenshots, live demos. Play coins move only between zlarp simulator wallets\n",
     "descEn" : "What it does\nSimulates a mobile crypto wallet: live prices, charts, send, receive, swap, Markets and Perps, in play coins\nCustomization\nWallet name, coin balances, currency, light or dark theme. Hold the top of the screen to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, screenshots, live demos. Play coins move only between zlarp simulator wallets\n",
-    "icon" : "images/18db3836-icon.png?v=1797785208",
+    "icon" : "images/18db3836-icon.png?v=1797785390",
     "id" : "18db3836",
     "ipa" : "33.6",
     "name" : "Trust Wallet Simulator",
