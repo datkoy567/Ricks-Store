@@ -62,5 +62,21 @@
     "sub" : "Fake",
     "subEn" : "",
     "ver" : "2.1.0 RC"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "OKX (iOS). This is a simulated version of the OKX app. You can customize the wallet balance as you wish, and perform trades or transfers, just like in the real app found on the App Store. For support, please contact via Telegram: @datkoy567",
+    "descEn" : "",
+    "icon" : "images/510d1eeb-icon.png?v=1797782793",
+    "id" : "510d1eeb",
+    "ipa" : "",
+    "name" : "OKX: Buy Bitcoin BTC & Crypto",
+    "price" : 0,
+    "shots" : [
+
+    ],
+    "sub" : "Fake",
+    "subEn" : "",
+    "ver" : "3.0.1 RC"
   }
 ]
