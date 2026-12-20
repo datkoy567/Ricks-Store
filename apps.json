@@ -189,9 +189,9 @@
     "descEn" : "Spoof your iPhone iCloud account information; you can add or remove any device you wish.",
     "icon" : "images/d58f274d-icon.png?v=1797785612",
     "id" : "d58f274d",
-    "ipa" : "",
+    "ipa" : "9.00",
     "name" : "Cài đặt",
-    "price" : 57.59,
+    "price" : 0,
     "shots" : [
       "images/d58f274d-1797785615-0.jpg?v=1797785617",
       "images/d58f274d-1797785617-1.jpg?v=1797785619",
@@ -208,7 +208,7 @@
     "descEn" : "A \"fake\" Find My iPhone app. You can add or remove any device you like—add as many as you want—with full integration into Maps. You can trigger a \"find\" command, causing the device to emit a signal, just like in the real app. It is 100% identical to the genuine application, with the only difference being that the iPhone devices themselves are virtual, simulated, or \"fake.\"",
     "icon" : "images/abb41cc8-icon.png?v=1797785933",
     "id" : "abb41cc8",
-    "ipa" : "",
+    "ipa" : "57.59",
     "name" : "Find My",
     "price" : 0,
     "shots" : [
@@ -219,5 +219,28 @@
     "sub" : "",
     "subEn" : "",
     "ver" : "2.0"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "Chức năng\nMô phỏng bảng điều khiển (dashboard) của một kênh video: số người đăng ký, lượt xem, thời gian xem và doanh thu – tất cả đều có thể chỉnh sửa.\nTùy chỉnh\nTên kênh, ảnh đại diện, huy hiệu xác minh, số người đăng ký, lượt xem, thời gian xem, doanh thu, video, danh sách phát, bình luận.\nCách cài đặt\nThêm vào màn hình chính trên iPhone giống như một ứng dụng thông thường, hoặc mở trực tiếp trên trình duyệt máy tính.\nPhù hợp nhất cho\nQuay màn hình, chụp ảnh màn hình, trình diễn trực tiếp (live demo), ghi lại thao tác trên máy tính.",
+    "descEn" : "What it does\nSimulates a video channel dashboard: subscribers, views, watch time and revenue, all editable\nCustomization\nChannel name, avatar, verified badge, subscribers, views, watch time, revenue, videos, playlists, comments\nInstall\nAdd to iPhone home screen like a normal app, or open in your browser on desktop\nBest for\nScreen recordings, screenshots, live demos, desktop recordings",
+    "icon" : "images/54553275-icon.png?v=1797786202",
+    "id" : "54553275",
+    "ipa" : "",
+    "name" : "YouTube Studio Simulator",
+    "price" : 14,
+    "shots" : [
+      "images/54553275-1797786218-0.jpg?v=1797786220",
+      "images/54553275-1797786220-1.jpg?v=1797786222",
+      "images/54553275-1797786222-2.jpg?v=1797786224",
+      "images/54553275-1797786224-3.jpg?v=1797786226",
+      "images/54553275-1797786226-4.jpg?v=1797786227",
+      "images/54553275-1797786227-5.jpg?v=1797786229",
+      "images/54553275-1797786229-6.jpg?v=1797786230",
+      "images/54553275-1797786230-7.jpg?v=1797786232"
+    ],
+    "sub" : "",
+    "subEn" : "",
+    "ver" : "1.0"
   }
 ]
