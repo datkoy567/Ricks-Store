@@ -182,5 +182,24 @@
     "sub" : "Fake App",
     "subEn" : "",
     "ver" : "3.0.1"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "Giả mạo phần thông tin tài khoản icloud iphone. có thể thêm hoặc xoá bất cứ thiết bị nào bạn muốn. ",
+    "descEn" : "Spoof your iPhone iCloud account information; you can add or remove any device you wish.",
+    "icon" : "images/d58f274d-icon.png?v=1797785612",
+    "id" : "d58f274d",
+    "ipa" : "",
+    "name" : "Cài đặt",
+    "price" : 0,
+    "shots" : [
+      "images/d58f274d-1797785615-0.jpg?v=1797785617",
+      "images/d58f274d-1797785617-1.jpg?v=1797785619",
+      "images/d58f274d-1797785619-2.jpg?v=1797785621",
+      "images/d58f274d-1797785621-3.jpg?v=1797785622"
+    ],
+    "sub" : "",
+    "subEn" : "Setting",
+    "ver" : "1.0"
   }
 ]
