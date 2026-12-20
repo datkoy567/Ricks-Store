@@ -39,28 +39,12 @@
     "id" : "12465709",
     "ipa" : "",
     "name" : "Binance",
-    "price" : 0,
+    "price" : 57.59,
     "shots" : [
 
     ],
     "sub" : "Finance, Trading, Investment",
     "subEn" : "",
     "ver" : "1.0"
-  },
-  {
-    "cat" : "Ứng dụng",
-    "desc" : "Fake Exness IPA (iOS). This is a simulated version of the Exness app. You can customize the wallet balance as you wish, and perform trades or transfers, just like in the real app found on the App Store. For support, please contact via Telegram: @datkoy567",
-    "descEn" : "",
-    "icon" : "images/e3473291-icon.png?v=1797782565",
-    "id" : "e3473291",
-    "ipa" : "",
-    "name" : "Exness Trade: Online Trading",
-    "price" : 0,
-    "shots" : [
-
-    ],
-    "sub" : "Fake",
-    "subEn" : "",
-    "ver" : "2.1.0 RC"
   }
 ]
