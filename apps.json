@@ -14,5 +14,21 @@
     "sub" : "Sửa hoặc xoá trong app admin",
     "subEn" : "Edit or delete in the admin app",
     "ver" : "1.0"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "",
+    "descEn" : "",
+    "icon" : "images/f707687e-icon.png?v=1797782071",
+    "id" : "f707687e",
+    "ipa" : "",
+    "name" : "Camera",
+    "price" : 24.69,
+    "shots" : [
+
+    ],
+    "sub" : "Camera Fake",
+    "subEn" : "",
+    "ver" : "3.0.1 RC"
   }
 ]
