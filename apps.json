@@ -1,3 +1,18 @@
 [
-  {"id":"demo","name":"Ứng dụng mẫu","sub":"Sửa hoặc xoá trong app admin","subEn":"Edit or delete in the admin app","cat":"Ứng dụng","icon":"","ver":"1.0","desc":"Mô tả ứng dụng của bạn ở đây.","descEn":"Your app description goes here.","ipa":"demo.ipa","price":0.99,"shots":[]}
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "Mô tả ứng dụng của bạn ở đây.",
+    "descEn" : "Your app description goes here.",
+    "icon" : "",
+    "id" : "demo",
+    "ipa" : "demo.ipa",
+    "name" : "Ứng dụng mẫu",
+    "price" : 0.99,
+    "shots" : [
+
+    ],
+    "sub" : "Sửa hoặc xoá trong app admin",
+    "subEn" : "Edit or delete in the admin app",
+    "ver" : "1.0"
+  }
 ]
