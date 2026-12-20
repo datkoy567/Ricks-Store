@@ -149,7 +149,7 @@
     "id" : "c3bb516f",
     "ipa" : "",
     "name" : "Notification Simulator",
-    "price" : 0,
+    "price" : 9,
     "shots" : [
       "images/c3bb516f-1797784970-0.jpg?v=1797784972",
       "images/c3bb516f-1797784972-1.jpg?v=1797784974",
@@ -159,5 +159,28 @@
     "sub" : "",
     "subEn" : "",
     "ver" : "1.0"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "What it does\nSimulates a mobile crypto wallet: live prices, charts, send, receive, swap, Markets and Perps, in play coins\nCustomization\nWallet name, coin balances, currency, light or dark theme. Hold the top of the screen to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, screenshots, live demos. Play coins move only between zlarp simulator wallets\n",
+    "descEn" : "What it does\nSimulates a mobile crypto wallet: live prices, charts, send, receive, swap, Markets and Perps, in play coins\nCustomization\nWallet name, coin balances, currency, light or dark theme. Hold the top of the screen to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, screenshots, live demos. Play coins move only between zlarp simulator wallets\n",
+    "icon" : "images/18db3836-icon.png?v=1797785208",
+    "id" : "18db3836",
+    "ipa" : "33.6",
+    "name" : "Trust Wallet Simulator",
+    "price" : 0,
+    "shots" : [
+      "images/18db3836-1797785215-0.jpg?v=1797785217",
+      "images/18db3836-1797785217-1.jpg?v=1797785219",
+      "images/18db3836-1797785219-2.jpg?v=1797785220",
+      "images/18db3836-1797785220-3.jpg?v=1797785222",
+      "images/18db3836-1797785222-4.jpg?v=1797785224",
+      "images/18db3836-1797785224-5.jpg?v=1797785226",
+      "images/18db3836-1797785226-6.jpg?v=1797785228",
+      "images/18db3836-1797785228-7.jpg?v=1797785239"
+    ],
+    "sub" : "Fake App",
+    "subEn" : "",
+    "ver" : "3.0.1"
   }
 ]
