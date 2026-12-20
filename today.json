@@ -1,3 +1,11 @@
 [
-  {"id":"c1","kicker":"Nổi bật","kickerEn":"Featured","title":"Ứng dụng mẫu","titleEn":"Sample app","media":"","app":"demo"}
+  {
+    "app" : "demo",
+    "id" : "c1",
+    "kicker" : "Nổi bật",
+    "kickerEn" : "Featured",
+    "media" : "images/c1-card.png?v=1797780518",
+    "title" : "Ứng dụng mẫu",
+    "titleEn" : "Sample app"
+  }
 ]
