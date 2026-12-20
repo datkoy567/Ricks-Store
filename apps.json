@@ -1,18 +1,18 @@
 [
   {
     "cat" : "Ứng dụng",
-    "desc" : "Mô tả ứng dụng của bạn ở đây.",
+    "desc" : "Phantom: Trading Wallet IPA (iOS). This is a simulated version of the Phantom app. You can customize the wallet balance as you wish, and perform trades or transfers, just like in the real app found on the App Store. For support, please contact via Telegram: @datkoy567",
     "descEn" : "Your app description goes here.",
-    "icon" : "",
+    "icon" : "images/demo-icon.png?v=1797783069",
     "id" : "demo",
     "ipa" : "demo.ipa",
-    "name" : "Ứng dụng mẫu",
-    "price" : 0.99,
+    "name" : "Phantom: Trading Wallet",
+    "price" : 59.57,
     "shots" : [
 
     ],
-    "sub" : "Sửa hoặc xoá trong app admin",
-    "subEn" : "Edit or delete in the admin app",
+    "sub" : "Phantom: Trading Wallet FAKE",
+    "subEn" : "Phantom: Trading Wallet FAKE",
     "ver" : "1.0"
   },
   {
