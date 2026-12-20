@@ -1,11 +1,11 @@
 [
   {
-    "app" : "demo",
+    "app" : "",
     "id" : "c1",
-    "kicker" : "Nổi bật",
-    "kickerEn" : "Featured",
-    "media" : "images/c1-card.png?v=1797781520",
-    "title" : "Ứng dụng mẫu",
-    "titleEn" : "Sample app"
+    "kicker" : "FAKE SHOP ",
+    "kickerEn" : "FAKE SHOP",
+    "media" : "images/c1-card.jpg?v=1797783671",
+    "title" : "Fake Ứng Dụng Ios ",
+    "titleEn" : "Fake iOS Apps"
   }
 ]
