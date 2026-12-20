@@ -1,0 +1,103 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kho ứng dụng</title>
+<style>
+:root{--bg:#fff;--fg:#000;--mut:#86868b;--sep:#e5e5ea;--card:#f2f2f7;--blue:#0a7aff;--g:#e9e9ee}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#fff;--mut:#98989d;--sep:#2c2c2e;--card:#1c1c1e;--blue:#0a84ff;--g:#2c2c2e}}
+:root[data-theme=dark]{--bg:#000;--fg:#fff;--mut:#98989d;--sep:#2c2c2e;--card:#1c1c1e;--blue:#0a84ff;--g:#2c2c2e}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) 0 130px}
+main{max-width:720px;margin:auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;margin:24px 0 16px;min-height:44px}
+h1{font-size:34px;line-height:1.1;margin:0;font-weight:800;letter-spacing:-.03em}
+.tb{display:flex;gap:8px}
+.cb{height:36px;min-width:36px;padding:0 13px;border-radius:99px;border:0;background:var(--card);color:var(--fg);font-size:14px;font-weight:600;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.cd{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;margin-bottom:26px;cursor:pointer;color:#fff;isolation:isolate;box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.bg{position:absolute;inset:0;background:linear-gradient(160deg,#5b7cfa,#b24bf3)}
+.bg img,.bg video{width:100%;height:100%;object-fit:cover;display:block}
+.ov{position:absolute;left:0;right:0;bottom:80px;padding:70px 22px 16px;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+.na .ov{bottom:0}
+.ov small{font-size:13px;font-weight:700;opacity:.85;text-transform:uppercase}
+.ov h2{margin:4px 0 0;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:-.025em}
+.ap{position:absolute;left:0;right:0;bottom:0;height:80px;display:flex;align-items:center;gap:12px;padding:0 16px;background:rgba(40,40,40,.4);-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+.ap .ic{width:48px;height:48px}.ap .t span{color:rgba(255,255,255,.75)}.ap .g{background:rgba(255,255,255,.28);color:#fff}
+.s{background:var(--card);border:0;border-radius:12px;padding:11px 14px;width:100%;font-size:17px;font-family:inherit;color:var(--fg);margin-bottom:8px}
+.r{display:flex;gap:14px;align-items:center;padding:10px 0;cursor:pointer}.r+.r{border-top:1px solid var(--sep)}
+.ic{width:64px;height:64px;border-radius:22.5%;object-fit:cover;background:var(--card);flex:none;box-shadow:0 0 0 .5px rgba(0,0,0,.15)}
+.t{flex:1;min-width:0}.t b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.t span{color:var(--mut);font-size:14px}
+.g{background:var(--g);color:var(--blue);font-weight:700;border:0;border-radius:99px;padding:7px 18px;font-size:15px;font-family:inherit;cursor:pointer;flex:none}
+.g.p{background:var(--blue);color:#fff;padding:8px 26px;margin-top:10px}
+.big .ic{width:112px;height:112px}.big h2{margin:0 0 2px;font-size:22px;letter-spacing:-.02em}
+.st{display:flex;margin:18px 0;padding:12px 0;border-block:1px solid var(--sep);text-align:center}
+.st div{flex:1;color:var(--mut);font-size:11px;font-weight:600}.st div+div{border-left:1px solid var(--sep)}.st b{display:block;font-size:20px;margin:4px 0}
+.sh{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-bottom:8px}
+.sh img,.sh video{height:400px;border-radius:16px;scroll-snap-align:start;flex:none;background:var(--card)}
+h3{font-size:22px;letter-spacing:-.02em;margin:22px 0 4px}p{white-space:pre-wrap;line-height:1.45}.mut{color:var(--mut)}
+nav{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:2px;padding:5px;width:min(94vw,440px);border-radius:99px;background:color-mix(in srgb,var(--bg) 68%,transparent);-webkit-backdrop-filter:blur(30px) saturate(1.8);backdrop-filter:blur(30px) saturate(1.8);box-shadow:0 8px 32px rgba(0,0,0,.18),0 0 0 .5px var(--sep)}
+nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px 6px;border-radius:99px;font-size:10.5px;font-weight:600;cursor:pointer}
+nav a.on{background:var(--g);color:var(--blue)}
+nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body><main></main><nav></nav>
+<script>
+const API="https://YOUR-WORKER.workers.dev"; // địa chỉ Worker của bạn
+const RAW="https://raw.githubusercontent.com/datkoy567/Ricks-Store/main/"; // dữ liệu đọc thẳng từ GitHub nên cập nhật ngay
+let BASE=RAW;
+const U=p=>!p||/^(https?:|data:)/.test(p)?p:BASE+p;
+const I={
+vi:{all:"Hôm nay",game:"Trò chơi",app:"Ứng dụng",find:"Tìm kiếm",ph:"Trò chơi, ứng dụng, v.v.",get:"Nhận",back:"Quay lại",about:"Giới thiệu",rate:"ĐÁNH GIÁ",nw:"Mới",ver:"PHIÊN BẢN",cat:"DANH MỤC",none:"Chưa có ứng dụng nào."},
+en:{all:"Today",game:"Games",app:"Apps",find:"Search",ph:"Games, Apps, Stories and More",get:"Get",back:"Back",about:"About",rate:"RATING",nw:"New",ver:"VERSION",cat:"CATEGORY",none:"No apps yet."}};
+const NAV=[["all",'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3"/>'],["game",'<rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="16" cy="12" r=".8"/><circle cx="18" cy="14" r=".8"/>'],["app",'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>'],["find",'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>']];
+const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{}};
+let A=[],TD=[],t="all",q="",lang=ls("lang")||((navigator.language||"").startsWith("vi")?"vi":"en"),mode=ls("mode")||"auto";
+const L=()=>I[lang],M=document.querySelector("main"),mq=matchMedia("(prefers-color-scheme:dark)"),
+esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),
+tx=(o,k)=>(lang=="en"&&o[k+"En"])||o[k]||"",
+isG=a=>/^(trò chơi|games?)$/i.test(a.cat),
+price=a=>a.price>0?"$"+a.price.toFixed(2):L().get,
+vid=m=>/\.(mp4|mov|webm)(\?|$)/i.test(m),
+media=m=>!m?"":vid(m)?`<video src="${esc(U(m))}" autoplay muted loop playsinline></video>`:`<img src="${esc(U(m))}" alt="">`,
+theme=()=>{document.documentElement.dataset.theme=mode=="auto"?(mq.matches?"dark":"light"):mode},
+head=l=>`<header>${l}<div class="tb"><button class="cb" data-act="lang">${lang=="vi"?"EN":"VI"}</button><button class="cb" data-act="mode" aria-label="Theme">${{auto:"◐",light:"☀︎",dark:"☾"}[mode]}</button></div></header>`,
+appRow=a=>`<img class="ic" src="${esc(U(a.icon))}" alt=""><div class="t"><b>${esc(a.name)}</b><span>${esc(tx(a,"sub"))}</span></div><button class="g" data-buy="${esc(a.id)}">${price(a)}</button>`,
+row=a=>`<div class="r" data-id="${esc(a.id)}">${appRow(a)}</div>`,
+card=k=>{const a=A.find(x=>x.id==k.app);return `<article class="cd ${a?"":"na"}" data-id="${esc(k.app)}"><div class="bg">${media(k.media)}</div><div class="ov"><small>${esc(tx(k,"kicker"))}</small><h2>${esc(tx(k,"title"))}</h2></div>${a?`<div class="ap">${appRow(a)}</div>`:""}</article>`},
+cards=()=>(TD.length?TD:A.slice(0,3).map(a=>({app:a.id,media:(a.shots||[])[0]||"",title:a.name,kicker:""}))).map(card).join("");
+mq.addEventListener("change",theme);
+function fill(){
+  const f=A.filter(a=>(t=="find"||(t=="game")==isG(a))&&(a.name+" "+tx(a,"sub")).toLowerCase().includes(q.toLowerCase()));
+  document.getElementById("res").innerHTML=f.map(row).join("")||`<p class="mut">${L().none}</p>`;
+}
+function list(){
+  M.innerHTML=head(`<h1>${L()[t]}</h1>`)+(t=="all"?cards():(t=="find"?`<input class="s" id="q" placeholder="${L().ph}" value="${esc(q)}">`:"")+'<div id="res"></div>');
+  if(t!="all")fill();
+}
+function detail(a){
+  M.innerHTML=head(`<a class="cb" href="#">‹ ${L().back}</a>`)+
+  `<div class="r big"><img class="ic" src="${esc(U(a.icon))}" alt=""><div class="t"><h2>${esc(a.name)}</h2><span>${esc(tx(a,"sub"))}</span><br><button class="g p" data-buy="${esc(a.id)}">${price(a)}</button></div></div>
+  <div class="st"><div>${L().rate}<b>${L().nw}</b></div><div>${L().ver}<b>${esc(a.ver)}</b></div><div>${L().cat}<b>${L()[isG(a)?"game":"app"]}</b></div></div>
+  ${(a.shots||[]).length?`<div class="sh">${a.shots.map(media).join("")}</div>`:""}
+  <h3>${L().about}</h3><p>${esc(tx(a,"desc"))}</p>`;
+}
+function render(keep){
+  const a=A.find(x=>x.id==decodeURIComponent(location.hash.slice(1)));
+  document.documentElement.lang=lang;theme();
+  a?detail(a):list();
+  document.querySelector("nav").innerHTML=NAV.map(([k,s])=>`<a data-t="${k}" class="${!a&&t==k?"on":""}"><svg viewBox="0 0 24 24">${s}</svg>${L()[k]}</a>`).join("");
+  if(!keep)scrollTo(0,0);
+}
+function buy(id){location.href=API+"/checkout?app="+encodeURIComponent(id)}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-act]");
+  if(g){if(g.dataset.act=="lang"){lang=lang=="vi"?"en":"vi";ls("lang",lang)}else{mode={auto:"light",light:"dark",dark:"auto"}[mode];ls("mode",mode)}render(1);return}
+  const b=e.target.closest("[data-buy]");if(b){buy(b.dataset.buy);return}
+  const r=e.target.closest("[data-id]");if(r&&r.dataset.id){location.hash=r.dataset.id;return}
+  const n=e.target.closest("nav a");if(n){t=n.dataset.t;location.hash="";render()}
+});
+document.addEventListener("input",e=>{if(e.target.id=="q"){q=e.target.value;fill()}});
+addEventListener("hashchange",()=>render());
+async function get(f){
+  for(const b of [RAW,""]){
+    try{const r=await fetch(b+f+"?x="+Date.now());if(r.ok){if(f=="apps.json")BASE=b;return await r.json()}}catch{}
+  }
+  return [];
+}
+Promise.all([get("apps.json"),get("today.json")]).then(([a,d])=>{A=a;TD=d;render()}).catch(()=>render());
+</script></body></html>
