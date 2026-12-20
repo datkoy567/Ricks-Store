@@ -96,5 +96,28 @@
     "sub" : "Fake",
     "subEn" : "",
     "ver" : "3.0.1 RC"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "What it does\nSimulates a game account profile with an avatar, inventory and followers you set\nCustomization\nUsername, in-game coins, friends, followers, inventory items, avatar outfit, displayed games\nInstall\nOpen in any desktop or mobile browser\nBest for\nScreen recordings, photos, skits, live demos",
+    "descEn" : "What it does\nSimulates a game account profile with an avatar, inventory and followers you set\nCustomization\nUsername, in-game coins, friends, followers, inventory items, avatar outfit, displayed games\nInstall\nOpen in any desktop or mobile browser\nBest for\nScreen recordings, photos, skits, live demos",
+    "icon" : "images/6cc806b4-icon.png?v=1797784359",
+    "id" : "6cc806b4",
+    "ipa" : "",
+    "name" : "Roblox Simulator",
+    "price" : 460.74,
+    "shots" : [
+      "images/6cc806b4-1797784441-0.jpg?v=1797784443",
+      "images/6cc806b4-1797784443-1.jpg?v=1797784445",
+      "images/6cc806b4-1797784445-2.jpg?v=1797784448",
+      "images/6cc806b4-1797784448-3.jpg?v=1797784450",
+      "images/6cc806b4-1797784450-4.jpg?v=1797784451",
+      "images/6cc806b4-1797784451-5.jpg?v=1797784453",
+      "images/6cc806b4-1797784453-6.jpg?v=1797784455",
+      "images/6cc806b4-1797784455-7.jpg?v=1797784457"
+    ],
+    "sub" : "",
+    "subEn" : "",
+    "ver" : "1.0 "
   }
 ]
