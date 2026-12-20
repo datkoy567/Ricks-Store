@@ -119,5 +119,26 @@
     "sub" : "",
     "subEn" : "",
     "ver" : "1.0 "
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "What it does\nSimulates a phone card wallet with over 200 card designs, a hold to pay animation and face unlock\nCustomization\nCards from the library or your photos, last four digits, card names, currency. Hold the top to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, photos, live demos. For looks only: the cards can't pay for anything and no real money is involved",
+    "descEn" : "What it does\nSimulates a phone card wallet with over 200 card designs, a hold to pay animation and face unlock\nCustomization\nCards from the library or your photos, last four digits, card names, currency. Hold the top to edit\nInstall\nAdd to iPhone home screen like a normal app\nBest for\nScreen recordings, photos, live demos. For looks only: the cards can't pay for anything and no real money is involved",
+    "icon" : "images/4630a3a9-icon.png?v=1797784581",
+    "id" : "4630a3a9",
+    "ipa" : "",
+    "name" : "Apple Wallet Simulator",
+    "price" : 0,
+    "shots" : [
+      "images/4630a3a9-1797784565-0.jpg?v=1797784567",
+      "images/4630a3a9-1797784567-1.jpg?v=1797784569",
+      "images/4630a3a9-1797784569-2.jpg?v=1797784579",
+      "images/4630a3a9-1797784581-4.jpg?v=1797784582",
+      "images/4630a3a9-1797784582-5.jpg?v=1797784584",
+      "images/4630a3a9-1797784584-6.jpg?v=1797784586"
+    ],
+    "sub" : "",
+    "subEn" : "",
+    "ver" : "1.0"
   }
 ]
