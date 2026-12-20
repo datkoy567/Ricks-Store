@@ -30,5 +30,21 @@
     "sub" : "Camera Fake",
     "subEn" : "",
     "ver" : "3.0.1 RC"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "Fake Binance IPA (iOS). This is a simulated version of the Binance app. You can customize the wallet balance as you wish, and perform trades or transfers, just like in the real app found on the App Store. For support, please contact via Telegram: @datkoy567",
+    "descEn" : "",
+    "icon" : "images/12465709-icon.png?v=1797782329",
+    "id" : "12465709",
+    "ipa" : "",
+    "name" : "Binance",
+    "price" : 0,
+    "shots" : [
+
+    ],
+    "sub" : "Finance, Trading, Investment",
+    "subEn" : "",
+    "ver" : "1.0"
   }
 ]
