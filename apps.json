@@ -201,5 +201,23 @@
     "sub" : "",
     "subEn" : "Setting",
     "ver" : "1.0"
+  },
+  {
+    "cat" : "Ứng dụng",
+    "desc" : "Fake app tìm trên iphone. thêm hoặc xoá bất cứ thiết bị nào bạn muốn. thêm vô số thiết bị, tích hợp với maps. có thể bấm tìm iphone và phát ra tín hiệu ảo. giống app thật 100% chỉ mỗi thiết bị iphone là máy ảo fake.",
+    "descEn" : "A \"fake\" Find My iPhone app. You can add or remove any device you like—add as many as you want—with full integration into Maps. You can trigger a \"find\" command, causing the device to emit a signal, just like in the real app. It is 100% identical to the genuine application, with the only difference being that the iPhone devices themselves are virtual, simulated, or \"fake.\"",
+    "icon" : "images/abb41cc8-icon.png?v=1797785933",
+    "id" : "abb41cc8",
+    "ipa" : "",
+    "name" : "Find My",
+    "price" : 0,
+    "shots" : [
+      "images/abb41cc8-1797785782-0.jpg?v=1797785784",
+      "images/abb41cc8-1797785784-1.jpg?v=1797785786",
+      "images/abb41cc8-1797785912-0.jpg?v=1797785914"
+    ],
+    "sub" : "",
+    "subEn" : "",
+    "ver" : "2.0"
   }
 ]
